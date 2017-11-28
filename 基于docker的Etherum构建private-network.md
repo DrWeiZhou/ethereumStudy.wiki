@@ -13,7 +13,7 @@ docker run -it --net=ethereum --name node2 -p 30304:30304 weizhou/ethereum:p2p
 ```
 * node1中创建网络，node2中新建目录后，在目录中建立创世块，创建同id网络
 > geth --datadir ./ --networkid 4321 console
-* 安装ping
+* node2中安装ping
 > ping node1 ##获得ip
 > admin.addPeer("enode://9faf2971196910d5db61de889568e2249a39c49025d851c33fe9138ddf9863035aab88e25d60d477207c9bd6e964f73c7dea588e4a03cb514096fb63739e100d@172.18.0.2:30303") ##node1的enode@node1的ip地址
 * 使用`admin.peers`可以查看到连接好的网络
