@@ -11,7 +11,7 @@ docker network create ethereum
 docker run -it --net=ethereum --name node1 -p 30303:30303 weizhou/ethereum:p2p
 docker run -it --net=ethereum --name node2 -p 30304:30304 weizhou/ethereum:p2p
 ```
-* node2中新建目录建立创世块，创建同id网络
+* node1中创建网络，node2中新建目录后，在目录中建立创世块，创建同id网络
 > geth --datadir ./ --networkid 4321 console
 * 安装ping
 > ping node1 ##获得ip
