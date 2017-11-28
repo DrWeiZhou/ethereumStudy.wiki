@@ -1,5 +1,6 @@
 参照[https://github.com/wanzhiguo/ethstudy/wiki](https://github.com/wanzhiguo/ethstudy/wiki)
 # 安装go-ethereum，solc 
+* 编译go-ethereum时使用`make all`，除`geth`外的其他命令如`bootnode`在`/go-ethereum/build/bin`下
 #  建立两个节点的私有链
 * > geth --datadir ./ init genesis.json
 * 创世文件'genesis.json'参照[https://github.com/ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)下Operating a private network
